@@ -1,0 +1,123 @@
+body{
+            padding:0%;
+            margin: 0%;
+        }
+        .container{
+            height: 100vh;
+            border:5px solid black;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            background: url("https://cdn.wallpapersafari.com/66/63/3wjXOY.jpg");
+            background-size: cover;
+            
+            
+        }
+        .sun{
+            background: url("https://static.independent.co.uk/s3fs-public/thumbnails/image/2018/11/24/15/sun-sun.jpg");
+            background-size:cover;
+            width: 100px;
+            height: 100px;
+            /* border:2px solid orangered; */
+            border-radius: 50%;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center; 
+        }
+        .mercury,.venus,.earth,.mars,.jupiter,.saturn,.uranus,.neptune{
+            /* border:3px solid white; */
+            border-radius: 50%;
+            /* display: flex;
+            justify-content: space-evenly;
+            align-items: center; */
+            position:absolute;
+           
+        }
+        .mercury{
+            width: 300px;
+            height: 150px;
+            
+            animation: rotate 8s linear infinite;
+            transform-origin: center center;  
+        }
+        .venus{
+            width: 500px;
+            height: 250px;
+            
+            animation: rotate 15s linear infinite;
+            transform-origin: center center;
+        }
+        .earth{
+            width: 600px;
+            height: 350px;
+            
+            animation: rotate 25s linear infinite;
+            transform-origin: center center;
+            
+        }
+        .mars{
+            width: 700px;
+            height: 450px;
+            
+            animation: rotate 35s linear infinite;
+            transform-origin: center center;
+        }
+        .jupiter{
+            width: 800px;
+            height: 550px;
+            
+            animation: rotate 45s linear infinite;
+            transform-origin: center center;
+        }
+        .saturn{
+            width: 900px;
+            height: 650px;
+            
+            animation: rotate 55s linear infinite;
+            transform-origin: center center;
+        }
+        .p1,.p2,.p3,.p4,.p5,.p6{
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            /* border:2px solid black; */
+            background-color: powderblue;
+            position: absolute;
+            transform: translate(-50%,-50%);
+            /* animation: rotate 8s linear infinite;
+            transform-origin: center center; */
+        }
+        @keyframes rotate {
+            from {
+                transform: 0%;
+        }
+            to {
+                transform: rotate(360deg);
+        }
+        }
+        .p1{
+            top:0;
+            left:70%;
+        }
+        .p2{
+            top:0;
+            left:70%;
+        }
+        .p3{
+            top:0;
+            left:67%;
+        }
+        .p4{
+            top:0;
+            left:66%;
+        }
+        .p5{
+            top:0;
+            left:63%;
+        }
+        .p6{
+            top:0;
+            left:63%;
+        }
+        
+        
